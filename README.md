@@ -1,5 +1,7 @@
 # 亚伯拉罕·林肯主题网站 | Abraham Lincoln Website
 
+**在线访问：https://reindeerch.github.io/lincoln-website/**
+
 中文为主、英文原文对照的林肯主题静态网站：生平、主要事件、演讲、党派、民主贡献、解放黑奴、后世影响、林肯为什么成为林肯，共八大专章。
 
 A static website about Abraham Lincoln (1809–1865), 16th President of the United States, in Chinese with English originals of his famous speeches. No build step; works by opening `index.html` or on GitHub Pages.
